@@ -5,3 +5,9 @@ node_modules
 dist/
 test/ui/shots/
 test/ui/results.json
+
+# Claude / AI agent files (kept locally, not committed)
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+plans/
